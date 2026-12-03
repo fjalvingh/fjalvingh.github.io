@@ -107,8 +107,7 @@ I put a timeout trigger on MSYN, so that it triggers when the bus is no longer a
 
 Running this should never see addresses outside 165524-165530, as no data arrives on the UART. But around the trigger point I see other addresses, like 165634 which reads 110776. At that address should be 110532.
 
-
-
+I removed all LA probes and the KM-11, and that made the board run the tests for 2 hours.. I am going to assume it was the LA load that caused the issue..
 
 
 ## Appendix A: The E30, E68, E69 PROMs.

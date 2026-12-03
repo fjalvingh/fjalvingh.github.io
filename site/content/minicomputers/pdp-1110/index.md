@@ -63,7 +63,7 @@ The user manual I have (DEC-11-H05AA-A-D_1105um) is for the 1973 revision (A-D).
 
 I have about 4 copies of every board. Which one of them works and which ones do not:
 
-* [Per-board operating status](98-board-statuses/index.md)
+* [Per-board operating status](80-board-repairs/index.md)
 
 ## Current loop converter and hidden 5V RS-232
 
