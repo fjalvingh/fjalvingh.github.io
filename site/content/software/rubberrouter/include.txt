@@ -1,5 +1,2 @@
 # RubberRouter, the PCB autorouter: its documentation lives in its own repository.
-# A local directory for now; the git form (git@github.com:fjalvingh/topologicalrouter/docs) once the
-# repository may be read by the site's build.
-git@github.com:fjalvingh/topologicalrouter/docs
-
+https://github.com/fjalvingh/topologicalrouter/docs
