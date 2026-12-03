@@ -11,3 +11,5 @@ secrets.
   an interactive disassembler in Java/Swing, pdp-11 for now.
 - [Sigrok and other logic analyzer decoders](saleae-decoders/index.md) -
   protocol decoders for Sigrok and the Saleae logic analyzers.
+- [RubberRouter](rubberrouter/index.md) - a topological PCB autorouter: how it is
+  used, how it routes, and its switches.
