@@ -18,7 +18,7 @@ This lists all boards that I have examined and their "working status", as far as
 
 | Board | Since | Status |
 | ---- | ---- | ---- |
-| #1 (E) | 2026-10-17 | [Repaired](80-board-repairs/10-m7261-1/index.md) 2026/11/08 |
+| #1 (E) | 2026-10-17 | [Repaired](10-m7261-1/index.md) 2026/11/08 |
 | #2 (E) | 2026-09-22 | Working from the start |
 
 ## G109 (G110)
