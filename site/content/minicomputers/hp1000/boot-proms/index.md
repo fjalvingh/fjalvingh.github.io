@@ -135,6 +135,31 @@ addr   octal   mnemonic        12992D label / comment
 07777  000000  =OCT 0
 ```
 
+## Looking at boot PROM code
+
+To determine what else is in the machine I needed to see the code for each boot prom. This is done as follows:
+
+* Set the S register to 001300 (prom 0, select code 13 which is my paper tape reader)
+* Press STORE, PRESET, IBL
+* Now move to the P register which should show 077700
+* Move to the M register and enter 077700, then STORE
+* Move to the T register, which now shows the content of the address in M
+* Press INC M to show the subsequent words.
+
+Repeat this with the S register on 041300, 101300, 141300 to check the other PROMs.
+
+In my machine this resulted in:
+
+| PROM | 1st 3 words | Decoded as boot PROM |
+| ---- | ----------- | -------------------- :
+| 00   | 066773 073702 063763 | 12992C, 264x terminal cartridge tape (via a 12966A/12968 serial card) |
+| 01   | 102501 100044 006111 | 12992H, ICD disc on HP-IB (7906H/7920H/7925H/9895) |
+| 10   | 102501 106501 013764 | 5081-2361, the standard 7900/7905 disc boot loader |
+| 11   | 106501 006011 027714 | 12992D, 7970 magnetic tape |
+
+Bad luck as I need a paper tape PROM. Luckily I found a PROM marked 1816-0420, which is that, in the other boxes I got with the machine ;)
+
+
 ## Booting the machine
 
 The machine will not auto-boot according to the documentation. It needs to boot from one of the boot PROMs. The process for that is the following:
