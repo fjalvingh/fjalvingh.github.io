@@ -151,7 +151,7 @@ Repeat this with the S register on 041300, 101300, 141300 to check the other PRO
 In my machine this resulted in:
 
 | PROM | 1st 3 words | Decoded as boot PROM |
-| ---- | ----------- | -------------------- :
+| ---- | ----------- | -------------------- |
 | 00   | 066773 073702 063763 | 12992C, 264x terminal cartridge tape (via a 12966A/12968 serial card) |
 | 01   | 102501 100044 006111 | 12992H, ICD disc on HP-IB (7906H/7920H/7925H/9895) |
 | 10   | 102501 106501 013764 | 5081-2361, the standard 7900/7905 disc boot loader |
