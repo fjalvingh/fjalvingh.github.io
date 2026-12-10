@@ -6,6 +6,7 @@ menu:
 
 The drives and other peripherals that hang off these machines.
 
+- [The Facit 4070 paper tape punch](facit-4070/index.md)
 - [The Cipher F890 tape drive](cipherf890/index.md)
 - [The Documation M200 punched card reader](documation-m200/index.md)
 - [The RL02 disk drive and the RL11 (M7762) controller](rl02/index.md)

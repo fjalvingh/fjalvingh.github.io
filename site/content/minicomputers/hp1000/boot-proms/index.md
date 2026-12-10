@@ -159,7 +159,6 @@ In my machine this resulted in:
 
 Bad luck as I need a paper tape PROM. Luckily I found a PROM marked 1816-0420, which is that, in the other boxes I got with the machine ;)
 
-
 ## Booting the machine
 
 The machine will not auto-boot according to the documentation. It needs to boot from one of the boot PROMs. The process for that is the following:
@@ -172,7 +171,7 @@ The Initial Binary Loader is controlled entirely through the S (switch) register
 
 In octal that works out to: S = (socket × 40000) + (select code × 100) + options. So socket 1, select code 24₈ → 042400.
 
-Select code: determined by the backplane slot the interface card sits in, counting up from 10₈ for the lowest I/O slot. In my case the disk controller is in the 3rd slot from the bottom so 12oct
+Select code: determined by the backplane slot the interface card sits in, counting up from 10₈ for the lowest I/O slot. In my case the disk controller is in the 3rd slot from the bottom which is marked as 12~oct~.
 
 Socket number: the U216 socket has the disk boot PROM. I have no idea which socket that is.
 
@@ -204,9 +203,9 @@ To actually start the load: press PRESET, RUN.
 
 ## Trying the boot on my machine
 
-I tried to boot off the RAID controller but that does not seem to do anything. However if I enter xx1300 then there is some life coming from the punched card reader: it moves a bit, then stops. Slot 13 indeed contains the reader card.
+I tried to boot off the RAID controller but that does not seem to do anything. Rik told me he cleared the disks so that's not surprising.
 
-## Determining which PROM is which..
+## Determining which PROM is which from the schematic..
 
 The schematic shows the following:
 

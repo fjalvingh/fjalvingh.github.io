@@ -32,6 +32,23 @@ We can see the following:
 
 - Pins J1 12..15 and N are connected to +5V. 12..15 are the inputs to the MM5307, hard tied to 1, so this hardcodes a bitrate of 9600bps. The N pin (P/EXT) connects to DOD of the baud rate select register (U62, sn74173 but marked as 8551 on the diagram) which is a 4 bit register with 3state outputs, and P/EXT connects to the two enable pins (H = disabled outputs).
 
+### A BACI test program
 
+The test program linked below tests the BACI card by repeatingly sending the ASCII character set to its output. It is in abs format, which can be written to a paper tape immediately. To run it, do the following:
 
+* Put the paper tape in the reader, set the reader to LOAD.
+* Set the S register to 141300 (14 = the paper tape boot PROM in my machine (U196), 13=the paper tape select code)
+* Press PRESET, IBL, RUN. This should now read the paper tape and stop before its end. The CPU is then halted.
+
+We are now going to start the program read in, as follows:
+
+* Set the S register to the select code of the BACI card (11 in my case).
+* Set the P register to 2000
+* Press Preset, then Run
+
+You should now see RSR232 output on the BACI output.
+
+* [A video showing the program in action](bacitest.mp4)
+* [The test program's source](bacitest.asm)
+* [The test program's binary image](bacitest.abs)
 
